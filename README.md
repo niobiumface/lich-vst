@@ -2,6 +2,8 @@
 
 Spectral wavetable synthesizer instrument with a lich above a spellbook as its interface: two wavetable oscillators with linear or spectral interpolation, eight warp modes, formant shift, comb, tilt and blur, SOUL DRAIN to smear, scatter or freeze the spectrum, two filters with three routings and a 4-slot mod matrix. Import or draw your own wavetables, export them, or drop any sample on the book to resynthesise it. 41 factory presets in 8 banks.
 
+<img src="docs/screenshot.png" alt="Lich plugin window" width="720">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/lich/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 instrument support or the Standalone x64 executable; Built with C++20 & JUCE.
 
 ## Download
